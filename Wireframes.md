@@ -6,4 +6,4 @@
   * Background Color: #FFFFFF
 * Login/Sign Up Form
   * Background Color: #FFFFFF
-
+## Sign-up Page
