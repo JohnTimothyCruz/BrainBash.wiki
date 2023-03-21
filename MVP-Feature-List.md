@@ -26,9 +26,9 @@ BrainBash, is a website for users to create, share, and study flashcards.
 * Logged in users can edit and delete their own classes.
 * All users can view other users' classes.
 
-## 6. Likes
-* Logged in users can post a like to a class.
-* Logged in users can delete their like to a class.
+## 6. Learners
+* Logged in users can 'learn' in a class, having it in their dashboard.
+* Logged in users can delete the classes they are learning in from their dashboard.
 
 # Bonus Features
 ## 7. Search
