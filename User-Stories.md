@@ -38,40 +38,40 @@
     * I can log out of my account and be redirected to the homepage.
       * So that I can easily log out to keep my information secure.
 
-## Classes
+## Decks
 
-### Create Classes
+### Create Decks
 
-* As a logged in user, I want to be able to post new classes.
-  * When I'm on the new class modal:
-    * I can write and submit a new class.
-      * So that I can share my card decks with my friends.
+* As a logged in user, I want to be able to post new decks.
+  * When I'm on the new deck modal:
+    * I can write and submit a new deck.
+      * So that I can share my flashcards with others.
 
-### Viewing Classes
+### Viewing Decks
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of classes organized by subject.
-  * When I'm on the `/subjects` page:
-    * I can view all the subjects and search classes in them.
-      * So that I can find and interact with the classes of others.
+* As a logged in _or_ logged out user, I want to be able to view a selection of decks.
+  * When I'm on the `/decks` page:
+    * I can view all the decks and search for specific ones.
+      * So that I can find and study a specific one.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific class and its associated deck and flashcards.
-  * When I'm on the `/class/:id` page:
-    * I can view the preview of the class, as well as the associated decks, and learners.
-      * So that I can read class information.
+* As a logged in _or_ logged out user, I want to be able to view a specific deck and its associated flashcards.
+  * When I'm on the `/decks/:id` page:
+    * I can view the preview of the deck, as well as the associated flashcards.
+      * So that I can read deck information.
 
-### Updating Classes
+### Updating Decks
 
-* As a logged in user, I want to be able to edit my classes by clicking an Edit button associated with the class anywhere that class appears.
-  * When I'm on the `/dashboard/:id` page:
-    * I can click "Edit" to make permanent changes to classes I have posted.
-      * So that I can fix any errors I make in my class.
+* As a logged in user, I want to be able to edit my decks by clicking an edit button associated with the deck when on my dashboard.
+  * When I'm on the `/users/:id` page:
+    * I can click "edit" to make permanent changes to decks I have posted.
+      * So that I can fix any errors I make in my decks.
 
-### Deleting Classes
+### Deleting decks
 
-* As a logged in user, I want to be able to delete my Classes by clicking a Delete button associated with the class anywhere that class appears.
-  * When I'm on the `/dashboard/:id` page:
-    * I can click "Delete" to permanently delete a class I have posted.
-      * So that when I no longer need that class I can delete it.
+* As a logged in user, I want to be able to delete my decks by clicking a Delete button associated with the decks anywhere that deck appears.
+  * When I'm on the `/users/:id` page:
+    * I can click "Delete" to permanently delete a deck I have posted.
+      * So that when I no longer need that deck I can delete it.
 
 ## Flashcards
 
