@@ -1,6 +1,6 @@
 # Database Schema and Backend Routes
 ## Database Schema
-![image](https://user-images.githubusercontent.com/112726832/226664782-9e8da274-d4f0-4e43-ae89-28c904bd84da.png)
+![image](https://user-images.githubusercontent.com/112726832/226684721-641549e7-8ad1-4c53-83ec-0ad6835a600c.png)
 ## Backend Routes
 ### User
 `GET /api/users`
@@ -29,11 +29,6 @@
 * Edits a class
 `DELETE /api/classes/:id`
 * Deletes a class
-### Likes
-`POST /api/likes/classes/:id`
-* Creates a like
-`DELETE /api/likes/classes/:id`
-* Deletes a like
 ### Learners
 `POST /api/learners/classes/:id`
 * Adds a learner to a class
