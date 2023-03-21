@@ -10,21 +10,21 @@ BrainBash, is a website for users to create, share, and study flashcards.
 
 ## 2. Hosing on Render
 
-## 3. Classes
-* Logged in users can create classes then add additional information afterwards.
-* Logged in users can edit and delete their own classes.
-* All users can view other users' classes.
-
-## 4. Decks
+## 3. Decks
 * Logged in users can create decks for classes then add additional information afterwards.
 * Logged in users can edit and delete their own decks.
 * All users can view other users' decks.
 
-## 5. Flashcards
+## 4. Flashcards
 * Logged in users can create flashcards for decks.
 * Logged in users can edit and delete their own flashcards.
 * All users can view other users' flashcards.
 * Logged in users can view flashcards in study mode.
+
+## 5. Classes
+* Logged in users can create classes then add additional information afterwards.
+* Logged in users can edit and delete their own classes.
+* All users can view other users' classes.
 
 ## 6. Likes
 * Logged in users can post a like to a class.
