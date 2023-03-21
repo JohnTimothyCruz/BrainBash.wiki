@@ -1,6 +1,6 @@
 # Database Schema and Backend Routes
 ## Database Schema
-![image](https://user-images.githubusercontent.com/112726832/226657820-cccfabfc-1ce9-4fed-bcad-43d3c68480f0.png)
+![image](https://user-images.githubusercontent.com/112726832/226661365-96639ba9-1af9-4242-8ed2-85274831533d.png)
 ## Backend Routes
 ### User
 `GET /api/users`
